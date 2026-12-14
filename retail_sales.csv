@@ -1,0 +1,41 @@
+order_id,order_date,customer_id,region,city,category,product,quantity,unit_price,unit_cost,discount
+5001,2026-01-03,C001,South,Chennai,Electronics,Wireless Mouse,2,650,390,0.05
+5002,2026-01-04,C002,North,Delhi,Home & Kitchen,Mixer Grinder,1,3200,2300,0.1
+5003,2026-01-06,C003,West,Mumbai,Fashion,Men's T-Shirt,3,499,250,0.0
+5004,2026-01-08,C004,South,Bengaluru,Electronics,Headphones,1,1800,1100,0.05
+5005,2026-01-10,C005,East,Kolkata,Home & Kitchen,Water Bottle,4,350,150,0.0
+5006,2026-01-13,C001,South,Chennai,Fashion,Women's Kurti,2,899,450,0.1
+5007,2026-01-16,C006,West,Pune,Electronics,Keyboard,1,1200,720,0.05
+5008,2026-01-19,C007,North,Jaipur,Fashion,Jeans,2,1499,800,0.15
+5009,2026-01-22,C008,East,Kolkata,Home & Kitchen,Cookware Set,1,2400,1600,0.05
+5010,2026-01-26,C009,South,Hyderabad,Electronics,USB-C Charger,3,799,420,0.0
+5011,2026-02-02,C010,West,Mumbai,Fashion,Women's Kurti,2,899,450,0.05
+5012,2026-02-05,C002,North,Delhi,Electronics,Smart Watch,1,3500,2400,0.1
+5013,2026-02-08,C011,South,Chennai,Home & Kitchen,Storage Box,5,299,130,0.0
+5014,2026-02-11,C012,East,Bhubaneswar,Fashion,Men's T-Shirt,2,499,250,0.05
+5015,2026-02-15,C013,West,Pune,Electronics,Wireless Mouse,2,650,390,0.0
+5016,2026-02-18,C014,North,Jaipur,Home & Kitchen,Mixer Grinder,1,3200,2300,0.05
+5017,2026-02-21,C015,South,Bengaluru,Fashion,Jeans,1,1499,800,0.1
+5018,2026-02-25,C016,West,Mumbai,Electronics,Headphones,2,1800,1100,0.05
+5019,2026-03-01,C017,East,Kolkata,Home & Kitchen,Cookware Set,1,2400,1600,0.0
+5020,2026-03-04,C001,South,Chennai,Electronics,Smart Watch,1,3500,2400,0.05
+5021,2026-03-07,C018,North,Delhi,Fashion,Men's T-Shirt,4,499,250,0.1
+5022,2026-03-10,C019,West,Pune,Home & Kitchen,Water Bottle,6,350,150,0.0
+5023,2026-03-14,C020,South,Hyderabad,Electronics,Keyboard,2,1200,720,0.05
+5024,2026-03-18,C021,East,Bhubaneswar,Fashion,Jeans,2,1499,800,0.05
+5025,2026-03-22,C022,North,Jaipur,Electronics,USB-C Charger,4,799,420,0.0
+5026,2026-04-02,C023,South,Chennai,Home & Kitchen,Mixer Grinder,1,3200,2300,0.05
+5027,2026-04-05,C024,West,Mumbai,Fashion,Women's Kurti,3,899,450,0.1
+5028,2026-04-09,C025,East,Kolkata,Electronics,Headphones,1,1800,1100,0.0
+5029,2026-04-13,C026,North,Delhi,Home & Kitchen,Storage Box,4,299,130,0.05
+5030,2026-04-18,C027,South,Bengaluru,Electronics,Wireless Mouse,3,650,390,0.0
+5031,2026-05-03,C028,West,Pune,Fashion,Jeans,2,1499,800,0.05
+5032,2026-05-07,C029,South,Chennai,Electronics,Smart Watch,1,3500,2400,0.1
+5033,2026-05-11,C030,North,Jaipur,Home & Kitchen,Cookware Set,2,2400,1600,0.05
+5034,2026-05-15,C031,East,Bhubaneswar,Fashion,Men's T-Shirt,3,499,250,0.0
+5035,2026-05-20,C032,West,Mumbai,Electronics,Keyboard,2,1200,720,0.05
+5036,2026-05-25,C033,South,Hyderabad,Home & Kitchen,Water Bottle,5,350,150,0.0
+5037,2026-06-02,C034,North,Delhi,Electronics,Headphones,2,1800,1100,0.1
+5038,2026-06-06,C035,South,Chennai,Fashion,Women's Kurti,2,899,450,0.05
+5039,2026-06-12,C036,West,Pune,Home & Kitchen,Storage Box,8,299,130,0.0
+5040,2026-06-19,C037,East,Kolkata,Electronics,USB-C Charger,5,799,420,0.05
